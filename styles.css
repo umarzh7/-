@@ -1,0 +1,10 @@
+.section {
+    height: 1000px; 
+    background-color: #f2f2f2;
+}
+
+@media (max-width: 767px) {
+    #mobile-menu {
+        background-color: #ffd700; 
+    }
+}
